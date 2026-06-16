@@ -1,0 +1,17 @@
+{
+  "name": "prakash-portfolio",
+  "version": "1.0.0",
+  "description": "Professional profile portfolio for Prakash R",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx http-server -p 3000 -c-1",
+    "start": "npx http-server -p 3000 -c-1"
+  },
+  "keywords": [
+    "portfolio",
+    "resume",
+    "prakash"
+  ],
+  "author": "Prakash R",
+  "license": "ISC"
+}
